@@ -1,0 +1,11 @@
+name: Suggest an idea
+description: An improvement or support for another AI tool
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should change, and how would it help you?
+    validations:
+      required: true

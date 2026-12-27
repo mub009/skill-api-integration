@@ -1,0 +1,22 @@
+name: Report a problem
+description: The skill did not install or did not behave as expected
+labels: ["bug"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: AI tool
+      placeholder: Claude Code, Cursor, ChatGPT...
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: What you sent and what the AI answered. Remove passwords, API keys and private data first.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
