@@ -12,7 +12,22 @@
 
 Use it for payment gateways, SMS, shipping, government or healthcare APIs, webhooks and SDKs, or to clean up old integration code.
 
-**Contents:** [Quick start](#quick-start) · [How it works](#how-it-works) · [Folder structure](#folder-structure) · [Languages](#languages) · [Install](#install) · [Safety](#safety) · [Contributing](#contributing)
+**Contents:** [Benefits](#benefits) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Folder structure](#folder-structure) · [Languages](#languages) · [Install](#install) · [Safety](#safety) · [Contributing](#contributing)
+
+## Benefits
+
+| Benefit | How the skill helps |
+| --- | --- |
+| **Less rework** | You see a plan and approve it before any code is written |
+| **Less repeated prompting** | Your structure rules are in the skill, so you don't explain them each time |
+| **Easy to find things** | Statuses are in `Enums/`, fields in `DTO/`, logic in `Repositories/` |
+| **Less duplicate code** | Shared code is written once and used by every provider |
+| **Easier testing** | Logic is outside the controllers, and tests never call the live API |
+| **Safer payments** | Retry rules help avoid charging a customer twice after a timeout |
+| **Better security** | Keys stay out of code, logs are masked, webhook signatures are checked |
+| **Easier handover** | Every integration has the same layout, so a new developer finds their way faster |
+
+For one very small API call, this structure can be more than you need.
 
 ## Quick start
 
